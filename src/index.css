@@ -1,0 +1,106 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+ 
+}
+body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+.parent{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding:40px;
+  width: 100%;
+}
+.card{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 350px;
+  width:300px;
+  background-color:#ffffff;
+  border-radius: 7.5%;
+  padding: 30px;
+  border:1px solid black;
+}
+
+.card .top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.top img{
+  width: 45px;
+  width: 45px;
+  border-radius: 50%;
+  border:1px solid #dadada;
+  padding: 2px;
+}
+.top button{
+  display: flex;
+  align-items: center;
+  border:1px solid #dadada;
+  padding:4px 8px;
+  border-radius:5px;
+  gap:3px;
+  background-color:transparent;
+
+}
+.centre{
+ margin-top: 20px; 
+}
+.centre h3{
+  font-size: 1rem;
+  font-weight:550;
+}
+.centre h3 span{
+  color: grey;
+  font-size: .6rem;
+  margin-left: 3px;
+  font-weight: lighter;
+}
+.centre h2{
+  font-size:large;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+.footer{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 60px;
+  
+}
+.footer h3{
+  font-size: 1rem;
+  font-weight: lighter;
+}
+.footer p{ 
+  font-size: x-small;
+  font-weight: bold;
+  color: grey;
+
+}
+.footer button{
+  color: white;
+  background-color: black;
+  padding:4px 8px;
+  border-radius: 8px;
+  
+}
+.centre h5 span {
+  background-color: rgb(246, 241, 241);
+  font-size: .7rem;
+  font-weight: lighter;
+  padding:1px 2px;
+  border:1px solid #c1baba;
+  border-radius: 3.5px;
+  margin-right: 2px;
+  margin-top:30px
+  
+}
